@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORE COFFEE</title>
+    <style>
+      body {
+        margin: 0;
+      }
+
+      .utama {
+        height: 100dvh;
+        width: 100dvw;
+        background-color: cornsilk;
+        flex-direction: column;
+      }
+
+      nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo {
+        padding: 30px;
+      }
+
+      a {
+        text-decoration: none;
+        color: rgb(1, 87, 1);
+
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      main {
+        flex: 10;
+        display: flex;
+        flex-direction: column;
+      }
+      main > section {
+        flex: 1;
+      }
+      .pos1 {
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: row;
+      }
+
+      .pos1 > section {
+        flex: 1;
+      }
+      .pos1 > .gambar {
+        flex: 1;
+        background-image: url("img/gambar1.webp");
+        background-size: cover;
+        background-repeat: no-repeat;
+        animation: animasigambar linear infinite 2s
+        border-radius: 40px 0px 0px 40px;
+        transform-style: preserve-3d;
+      }
+
+      @keyframes animasigambar {
+  0% {
+    transform: rotateY(0deg) rotateZ(0deg);
+  }
+  50% {
+    transform: rotateY(180deg) rotateZ(2deg); /* Sedikit miring di tengah */
+  }
+  100% {
+    transform: rotateY(360deg) rotateZ(0deg);
+  }
+}
+
+      .pos1 > .judul {
+        padding: 5dvw;
+      }
+
+      .pos1 > .judul > h1 {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        color: rgb(1, 87, 1);
+      }
+
+      .pos1 > .judul > h1:hover{
+        color: red;
+      }
+      .pos1 > .judul > p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 2rem;
+      }
+
+      footer {
+        flex: 2;
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: row;
+      }
+      footer > section {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      button {
+        background-color: rgb(1, 87, 1);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: white;
+        font-weight: bold;
+        border-radius: 10px;
+        font-size: 30px;
+        width: 400px;
+        height: 100px;
+        transition: background-color 2s, width 2s, heigh 2s, font-size 2s;
+      }
+
+      button:hover{
+        background-color: red;
+        width: 600px;
+        height: 200px;
+        font-size: 40px;
+      }
+
+      .promo {
+        font-size: 40px;
+        font-weight: bold;
+        color: red;
+      }
+      .harga {
+        font-size: 40px;
+        font-weight: bold;
+        color: hitam;
+      }
+
+      .produk{
+        font-size: 40px;
+        font-weight: bold;
+        /*color: black;*/
+        animation: animasiproduk alternate infinite 4s;
+      }
+
+      @keyframes animasiproduk{
+        0% {color: red;}
+        20% {color: orange;}
+        40% {color: green;}
+        60% {color: blue;}
+        80% {color: purple;}
+        100% {color: brown;}
+      }
+    </style>
+  </head>
+  <body>
+    <main class="utama">
+      <header>
+        <nav>
+          <img class="logo" src="img/logo.png" alt="" width="80px" />
+          <a href="">About</a>
+          <a href="">Menu</a>
+          <a href="">Store</a>
+        </nav>
+      </header>
+      <main>
+        <section class="pos1">
+          <section class="judul">
+            <h1>Grind The Essentials</h1>
+            <p>
+              Dibuat dari biji kopi Indonesia pilihan untuk pengalaman minum
+              kopi terbaik setiap hari
+            </p>
+            <br />
+            <br /><br />
+            <label class="produk">Iced ButterScotch Sea Salt Latte</label>
+            <br />
+            <label class="promo"><del>Rp. 34.000</del></label>
+            <label class="harga">Rp. 10.000</label>
+            <br /><br />
+            <button>ORDER SEKARANG</button>
+          </section>
+          <section class="gambar"></section>
+        </section>
+      </main>
+      <footer>
+        <section>
+          <img src="img/logo.png" alt="" srcset="" width="150px" />
+        </section>
+        <section>
+          <p>
+            Thamrin Plaza. Jl. M.H. Thamrin Kav. 8-9 Lt. PH. Kebon Melati, Tanah
+            Abang, Jakarta Pusat
+          </p>
+        </section>
+        <section>
+          <p>
+            Directorate General of Consumer Protection and Trade Compliance,
+            Ministry of Trade of the Republic of Indonesia
+          </p>
+        </section>
+      </footer>
+    </main>
+  </body>
+</html>
